@@ -2,6 +2,6 @@
 
 @layer base {
   body {
-    @apply text-center min-h-screen grid place-items-center text-3xl bg-gray-800 text-white;
+    @apply text-center font-mono p-20 min-h-screen grid place-items-center text-3xl bg-gray-800 text-white;
   }
 }
